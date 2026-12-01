@@ -11,8 +11,8 @@ Repositorio independiente correspondiente al **Problema 2 (ET.02.03)** dentro de
 | Etapa | Actividad | Rama / Entregable | Pareja Responsable |
 | :--- | :--- | :--- | :--- |
 | **Paso 1** | Implementación del programa en Java + Maven (SOLID) | Rama `develop` | **Pareja 2:** Raúl Martínez y Silviu-Daniel Zamfir |
-| **Paso 2** | Diseño de casos de prueba (clases equiv., límites, PICT, MC/DC) | `ISO2-2026-Grupo3C1.02-Testing-P2.pdf` + Wiki | **Pareja 3** Sin Asignar |
-| **Paso 3** | Implementación de pruebas JUnit 5 y cobertura JaCoCo ($\ge 80\%$) | Rama `hotfix` + Informes en Wiki | **Pareja 1** Sin Asignar |
+| **Paso 2** | Diseño de casos de prueba (clases equiv., límites, PICT, MC/DC) | `ISO2-2026-Grupo3C1.02-Testing-P2.pdf` + Wiki | **Pareja 3**  Álvaro Martínez y Álvaro Meléndez |
+| **Paso 3** | Implementación de pruebas JUnit 5 y cobertura JaCoCo ($\ge 80\%$) | Rama `hotfix` + Informes en Wiki | **Pareja 1** Rubén Alamino y Javier Casasola |
 
 ---
 
