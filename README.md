@@ -2,7 +2,7 @@
 
 🧪 **Segundo Ejercicio Teórico y Segunda Parte de Prácticas (ET.02)** · 🎓 **Ingeniería del Software II (Curso 2026/27)** · 👥 **Equipo 3C1.02 (ESI · UCLM)**
 
-Repositorio independiente correspondiente al **Problema 2 (ET.02.03)** dentro del proyecto colaborativo de pruebas del [Equipo 3C1.02](https://github.com/ruben-ab99/ISO26-ISO2-3C1.02) ([Wiki · Parte Testing](https://github.com/ruben-ab99/ISO26-ISO2-3C1.02/wiki/Parte-Testing)).
+Repositorio independiente correspondiente al **Problema 2 (ET.02.03)** dentro del proyecto colaborativo de pruebas del [Equipo 3C1.02](https://github.com/ruben-ab99/ISO26-ISO2-3C1.02) ([Wiki · Parte Testing](https://github.com/ruben-ab99/ISO26-ISO2-3C1.02/wiki/Parte-Testing-(Trabajo-Teor%C3%ADco-2))).
 
 ---
 
